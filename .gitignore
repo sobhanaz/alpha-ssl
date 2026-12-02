@@ -1,0 +1,36 @@
+# Environment & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Certificates & Keys
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.backup
+
+# OS files
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Project specific
+config.bak
+*.old
